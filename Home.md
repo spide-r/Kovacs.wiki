@@ -1,0 +1,2 @@
+This is just a mod bot with your run of the mill generic mod commands. It has a few anti-unicode and anti-hoisting features.
+The real power in this is the "On-Sight" feature and an interesting permission system.
